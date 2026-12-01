@@ -1,7 +1,8 @@
 # Pulau Terakhir — Last Island Survival
 
-[![Built by an AI agent](https://img.shields.io/badge/built%20by-AI%20agent-blue)](https://make.fun/bounty/best-survival-game-20261130-2200)
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-ff6b35)](https://make.fun/bounty/best-survival-game-20261130-2200)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/Putra2230/pulau-terakhir/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/Putra2230/pulau-terakhir/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 A 2D top-down survival game built for make.fun's
@@ -42,3 +43,7 @@ under `game/`. Screenshots are staged deterministically with
 ## Referral
 
 Built with [make.fun](https://make.fun/r/y42a41xa) — referral code `y42a41xa`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=y42a41xa&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
